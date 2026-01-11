@@ -1,0 +1,68 @@
+
+:root{
+  --bg:#0b1220;
+  --card:#0f1a2e;
+  --muted:#9fb3c8;
+  --text:#e6eef7;
+  --accent:#7aa2ff;
+}
+
+body{
+  background: linear-gradient(180deg, #0b1220 0%, #0a0f1c 60%, #070b13 100%);
+}
+
+.app-header{
+  padding: 18px 10px 10px 10px;
+  margin-bottom: 10px;
+}
+
+.app-title{
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--text);
+  letter-spacing: .2px;
+}
+
+.app-subtitle{
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+.section-title{
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.kpi-card{
+  background: rgba(15,26,46,.9);
+  border: 1px solid rgba(255,255,255,.08);
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.25);
+}
+
+.kpi-title{
+  color: var(--muted);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: .6px;
+}
+
+.kpi-value{
+  color: var(--text);
+  font-size: 26px;
+  font-weight: 800;
+  margin-top: 6px;
+}
+
+.kpi-subtitle{
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 2px;
+}
+
+.footnote{
+  color: rgba(255,255,255,.5);
+  font-size: 12px;
+  margin: 18px 0 28px 0;
+}
